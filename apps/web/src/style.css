@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+@plugin "daisyui" {
+  themes: forest --default;
+}
+
+@layer utilities {
+  .no-spinner::-webkit-outer-spin-button,
+  .no-spinner::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  .no-spinner {
+    -moz-appearance: textfield;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-y: scroll;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  user-select: none;
+}
+
+.product-name {
+  font-family: 'Mogra', cursive;
+}
+
+.section-title {
+  font-family: 'Mogra', cursive;
+}

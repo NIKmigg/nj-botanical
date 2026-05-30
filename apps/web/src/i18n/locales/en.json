@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "name": "NJ Botanical",
+    "tagline": "Where quality takes root."
+  },
+  "global": {
+    "error": "An error occurred. Please try again.",
+    "validationErrors": "There are still validation errors in the form.",
+    "close": "Close",
+    "cancel": "Cancel"
+  },
+  "nav": {
+    "home": "Home",
+    "plants": "Plants",
+    "info": "Info"
+  },
+  "home": {
+    "cta": "View products",
+    "hero": [
+      {
+        "title": "Young plants that settle in well.",
+        "text": "Discover strong tomato plants, zucchini plants, cucumber plants and kitchen herbs raised with careful nursery work.",
+        "subtext": "Regional. Seasonal. NJ Botanical."
+      },
+      {
+        "title": "Everything for your garden bed.",
+        "text": "Our plants stand for healthy roots, resilient varieties and honest advice from the first pot to harvest.",
+        "subtext": "From the greenhouse straight to your garden."
+      },
+      {
+        "title": "Where quality takes root.",
+        "text": "NJ Botanical combines sustainable cultivation with practical garden experience. Our young plants grow in ideal conditions and arrive ready for beds, balconies and raised beds.",
+        "subtext": "Plants made to bring joy."
+      }
+    ]
+  },
+  "info": {
+    "title": "NJ Botanical",
+    "text": "We carefully raise resilient vegetable seedlings, herbs and seasonal garden plants. If you have questions about location, care or pickup, we are happy to help.",
+    "badges": [
+      "Tomato plants",
+      "Zucchini plants",
+      "Cucumber plants",
+      "Herbs"
+    ]
+  },
+  "apiErrors": {
+    "UNAUTHORIZED": "Authorization required. Please log in.",
+    "INTERNAL_SERVER_ERROR": "Something went wrong. Please try again later.",
+    "VALIDATION_FAILED": "Please check the provided data.",
+    "EMAIL_EXISTS": "This email is already registered.",
+    "PASSWORD_TOO_SHORT": "The password is too short.",
+    "INVALID_CREDENTIALS": "Invalid email or password.",
+    "PRODUCT_NOT_FOUND": "Product not found.",
+    "INVALID_PRICE": "The price must be a valid number.",
+    "USER_NOT_FOUND": "User not found."
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "guest": "Guest",
+    "orders": "My orders",
+    "userName": "User name",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "nameRequired": "Name is required.",
+    "emailRequired": "Email is required.",
+    "emailInvalid": "Invalid email.",
+    "passwordRequired": "Password is required.",
+    "confirmPasswordRequired": "Confirm your password.",
+    "passwordsDoNotMatch": "Passwords do not match.",
+    "loginSuccess": "Logged in successfully.",
+    "loginError": "Failed to login user.",
+    "registerSuccess": "Registered successfully.",
+    "registerError": "Failed to register user.",
+    "fetchUserSuccess": "User information fetched successfully.",
+    "fetchUserError": "Failed to fetch user information.",
+    "loadAuthError": "Failed to load authentication data."
+  },
+  "cart": {
+    "title": "Your cart",
+    "intro": "Review and order, or keep shopping.",
+    "empty": "Your cart is still empty. Take a look around our shop!",
+    "toProducts": "View products",
+    "checkout": "Continue to order",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "quantity": "Quantity",
+    "removeTitle": "Remove item",
+    "removeQuestion": "Really remove {title} from the cart?",
+    "removeConfirm": "Yes, remove",
+    "plant": "Plant",
+    "unit": {
+      "piece": "piece",
+      "tray": "tray",
+      "bundle": "bundle"
+    },
+    "loadError": "Failed to load cart.",
+    "addSuccess": "Product added to cart.",
+    "addError": "Failed to add product to cart.",
+    "removeSuccess": "Product removed from cart.",
+    "removeError": "Failed to remove product from cart.",
+    "updateQtyError": "Failed to update qty.",
+    "clearError": "Failed to clear cart."
+  },
+  "address": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "street": "Street",
+    "houseNumber": "No.",
+    "zip": "ZIP",
+    "city": "City",
+    "country": "Country",
+    "phone": "Phone",
+    "streetPlaceholder": "Sample Street",
+    "countryPlaceholder": "Germany"
+  },
+  "order": {
+    "title": "Complete order",
+    "intro": "Please enter your shipping and billing address.",
+    "shippingAddress": "Shipping address",
+    "billingAddress": "Billing address",
+    "sameBilling": "Billing address is the same as shipping address",
+    "billingCopied": "The billing address will be copied from the shipping address.",
+    "saveAddresses": "Save shipping and billing address for future orders",
+    "paymentMethod": "Payment method",
+    "cashOnly": "Currently only cash payment is available.",
+    "other": "Other",
+    "comment": "Comment",
+    "items": "Order items",
+    "submit": "Complete order",
+    "confirmTitle": "Confirm order",
+    "confirmText": "Do you really want to complete the order and place a paid order for {total}?",
+    "confirmSubmit": "Yes, place order",
+    "number": "Order number",
+    "statusLabel": "Status",
+    "addresses": "Addresses",
+    "orderedAt": "Order from {date}",
+    "createProblem": "There was a problem with the order. Please try again later.",
+    "createConsoleError": "Error creating order:",
+    "successTitle": "Order completed",
+    "successThanks": "Thank you for your order!",
+    "successHint": "You can view your order status under \"My orders\".",
+    "listTitle": "My orders",
+    "listIntro": "Information and updates about your orders.",
+    "empty": "You have not placed any orders yet.",
+    "loadError": "Failed to load order.",
+    "createError": "Failed to create order.",
+    "createSuccess": "Order created successfully.",
+    "status": {
+      "submitted": "Submitted",
+      "pending": "Pending",
+      "cancelled": "Cancelled"
+    }
+  },
+  "product": {
+    "loadError": "Failed to load product.",
+    "createError": "Failed to create product.",
+    "details": "Click for details",
+    "addToCart": "Add to cart",
+    "imageAlt": "Product image",
+    "section": {
+      "location": "Location",
+      "care": "Care",
+      "harvest": "Harvest & taste"
+    },
+    "facts": {
+      "sun": "Sun",
+      "partial_shade": "Partial shade",
+      "shade": "Shade",
+      "low": "low water",
+      "medium": "moderate watering",
+      "high": "plenty of water",
+      "frost_tender": "frost tender",
+      "hardy": "hardy",
+      "perennial": "perennial",
+      "indoor": "Indoor",
+      "outdoor": "Outdoor",
+      "greenhouse": "Greenhouse",
+      "spacing": "Plant spacing {value} cm",
+      "height": "Height up to {value} cm",
+      "harvestMonth": "Harvest {month}",
+      "pot": "{size} cm pot"
+    }
+  }
+}

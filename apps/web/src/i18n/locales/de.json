@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "name": "NJ Botanical",
+    "tagline": "Wo Qualität Wurzeln schlägt."
+  },
+  "global": {
+    "error": "Es ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
+    "validationErrors": "Es gibt noch Validierungsfehler in der Maske.",
+    "close": "Schließen",
+    "cancel": "Abbrechen"
+  },
+  "nav": {
+    "home": "Home",
+    "plants": "Pflanzen",
+    "info": "Info"
+  },
+  "home": {
+    "cta": "Zu den Produkten",
+    "hero": [
+      {
+        "title": "Jungpflanzen, die gut anwachsen.",
+        "text": "Entdecke kräftige Tomatenpflanzen, Zucchinipflanzen, Gurkenpflanzen und Küchenkräuter aus sorgfältiger Gärtnerei-Aufzucht.",
+        "subtext": "Regional. Saisonal. NJ Botanical."
+      },
+      {
+        "title": "Alles für dein Beet.",
+        "text": "Unsere Pflanzen stehen für gesunde Wurzeln, robuste Sorten und ehrliche Beratung vom ersten Topf bis zur Ernte.",
+        "subtext": "Vom Gewächshaus direkt in deinen Garten."
+      },
+      {
+        "title": "Wo Qualität Wurzeln schlägt.",
+        "text": "NJ Botanical verbindet nachhaltige Aufzucht mit praktischer Gartenerfahrung. Unsere Jungpflanzen wachsen unter besten Bedingungen und kommen bereit für Beet, Balkon und Hochbeet.",
+        "subtext": "Pflanzen, die Freude machen."
+      }
+    ]
+  },
+  "info": {
+    "title": "NJ Botanical",
+    "text": "Wir ziehen robuste Gemüsejungpflanzen, Kräuter und saisonale Gartenpflanzen mit Sorgfalt vor. Für Fragen zu Standort, Pflege oder Abholung helfen wir dir gern weiter.",
+    "badges": [
+      "Tomatenpflanzen",
+      "Zucchinipflanzen",
+      "Gurkenpflanzen",
+      "Kräuter"
+    ]
+  },
+  "apiErrors": {
+    "UNAUTHORIZED": "Autorisierung erforderlich. Bitte anmelden.",
+    "INTERNAL_SERVER_ERROR": "Ein Fehler ist aufgetreten. Bitte später erneut versuchen.",
+    "VALIDATION_FAILED": "Die eingegebenen Daten sind ungültig.",
+    "EMAIL_EXISTS": "Diese E-Mail ist bereits registriert.",
+    "PASSWORD_TOO_SHORT": "Das Passwort ist zu kurz.",
+    "INVALID_CREDENTIALS": "Ungültige E-Mail oder Passwort.",
+    "PRODUCT_NOT_FOUND": "Produkt nicht gefunden.",
+    "INVALID_PRICE": "Der Preis muss eine gültige Zahl sein.",
+    "USER_NOT_FOUND": "Benutzer nicht gefunden."
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Registrieren",
+    "guest": "Gast",
+    "orders": "Meine Bestellungen",
+    "userName": "Benutzername",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "nameRequired": "Name ist erforderlich.",
+    "emailRequired": "E-Mail ist erforderlich.",
+    "emailInvalid": "E-Mail ist ungültig.",
+    "passwordRequired": "Passwort ist erforderlich.",
+    "confirmPasswordRequired": "Bitte bestätige dein Passwort.",
+    "passwordsDoNotMatch": "Die Passwörter stimmen nicht überein.",
+    "loginSuccess": "Erfolgreich eingeloggt.",
+    "loginError": "Fehler beim Login.",
+    "registerSuccess": "Erfolgreich registriert.",
+    "registerError": "Fehler bei der Registrierung.",
+    "fetchUserSuccess": "Benutzerdaten erfolgreich geladen.",
+    "fetchUserError": "Fehler beim Laden der Benutzerdaten.",
+    "loadAuthError": "Fehler beim Laden der Authentifizierungsdaten."
+  },
+  "cart": {
+    "title": "Dein Warenkorb",
+    "intro": "Prüfen und bestellen oder weiter shoppen.",
+    "empty": "Dein Warenkorb ist noch leer. Schau dich doch in unserem Shop um!",
+    "toProducts": "Zu den Produkten",
+    "checkout": "Weiter zur Bestellung",
+    "total": "Gesamtsumme",
+    "subtotal": "Zwischensumme",
+    "quantity": "Menge",
+    "removeTitle": "Artikel entfernen",
+    "removeQuestion": "Artikel {title} wirklich aus dem Warenkorb entfernen?",
+    "removeConfirm": "Ja, entfernen",
+    "plant": "Pflanze",
+    "unit": {
+      "piece": "Stück",
+      "tray": "Palette",
+      "bundle": "Bund"
+    },
+    "loadError": "Warenkorb konnte nicht geladen werden.",
+    "addSuccess": "Produkt wurde zum Warenkorb hinzugefügt.",
+    "addError": "Produkt konnte nicht zum Warenkorb hinzugefügt werden.",
+    "removeSuccess": "Produkt wurde aus dem Warenkorb entfernt.",
+    "removeError": "Produkt konnte nicht aus dem Warenkorb entfernt werden.",
+    "updateQtyError": "Menge konnte nicht aktualisiert werden.",
+    "clearError": "Warenkorb konnte nicht geleert werden."
+  },
+  "address": {
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "street": "Straße",
+    "houseNumber": "Nr.",
+    "zip": "PLZ",
+    "city": "Stadt",
+    "country": "Land",
+    "phone": "Telefon",
+    "streetPlaceholder": "Musterstraße",
+    "countryPlaceholder": "Deutschland"
+  },
+  "order": {
+    "title": "Bestellung abschließen",
+    "intro": "Bitte gib deine Liefer- und Rechnungsadresse ein.",
+    "shippingAddress": "Lieferadresse",
+    "billingAddress": "Rechnungsadresse",
+    "sameBilling": "Rechnungsadresse ist gleich Lieferadresse",
+    "billingCopied": "Die Rechnungsadresse wird von der Lieferadresse übernommen.",
+    "saveAddresses": "Liefer- und Rechnungsadresse für zukünftige Bestellungen speichern",
+    "paymentMethod": "Zahlungsmethode",
+    "cashOnly": "Aktuell ist nur Barzahlung verfügbar.",
+    "other": "Sonstiges",
+    "comment": "Bemerkung",
+    "items": "Bestellartikel",
+    "submit": "Bestellung abschließen",
+    "confirmTitle": "Bestellung bestätigen",
+    "confirmText": "Möchtest du die Bestellung wirklich abschließen und zahlungspflichtig für {total} bestellen?",
+    "confirmSubmit": "Ja, Bestellung abschicken",
+    "number": "Bestellnummer",
+    "statusLabel": "Status",
+    "addresses": "Adressen",
+    "orderedAt": "Bestellung vom {date}",
+    "createProblem": "Es gab ein Problem bei der Bestellung. Bitte versuche es später erneut.",
+    "createConsoleError": "Fehler beim Erstellen der Bestellung:",
+    "successTitle": "Bestellung abgeschlossen",
+    "successThanks": "Vielen Dank für deine Bestellung!",
+    "successHint": "Du kannst den Status deiner Bestellung unter \"Meine Bestellungen\" einsehen.",
+    "listTitle": "Meine Bestellungen",
+    "listIntro": "Informationen und Updates zu deinen Bestellungen.",
+    "empty": "Du hast noch keine Bestellungen aufgegeben.",
+    "loadError": "Bestellung konnte nicht geladen werden.",
+    "createError": "Bestellung konnte nicht erstellt werden.",
+    "createSuccess": "Bestellung wurde erfolgreich erstellt.",
+    "status": {
+      "submitted": "Bestellt",
+      "pending": "Offen",
+      "cancelled": "Abgebrochen"
+    }
+  },
+  "product": {
+    "loadError": "Produkt konnte nicht geladen werden.",
+    "createError": "Produkt konnte nicht erstellt werden.",
+    "details": "Klicken für Details",
+    "addToCart": "In den Warenkorb",
+    "imageAlt": "Produktbild",
+    "section": {
+      "location": "Standort",
+      "care": "Pflege",
+      "harvest": "Ernte & Geschmack"
+    },
+    "facts": {
+      "sun": "Sonne",
+      "partial_shade": "Halbschatten",
+      "shade": "Schatten",
+      "low": "wenig Wasser",
+      "medium": "mäßig gießen",
+      "high": "viel Wasser",
+      "frost_tender": "frostempfindlich",
+      "hardy": "winterhart",
+      "perennial": "mehrjährig",
+      "indoor": "Innenbereich",
+      "outdoor": "Freiland",
+      "greenhouse": "Gewächshaus",
+      "spacing": "Pflanzabstand {value} cm",
+      "height": "Wuchshöhe bis {value} cm",
+      "harvestMonth": "Ernte {month}",
+      "pot": "{size} cm Topf"
+    }
+  }
+}
