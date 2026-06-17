@@ -15,4 +15,16 @@ export class UserController {
       next(err);
     }
   };
+
+  deleteMe = async (req: Request, res: Response, next: NextFunction) => {
+    try {
+      await this.userService.deleteAccount(req.user!.userId);
+
+      res.status(200).json({
+        message: "Account deleted successfully",
+      });
+    } catch (err) {
+      next(err);
+    }
+  };
 }

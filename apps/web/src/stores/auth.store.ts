@@ -1,7 +1,13 @@
 import { defineStore } from 'pinia';
 import { userApi } from '@/api/user.api';
 import { useAlertStore } from './alert.store';
-import type { LoginInput, SignupInput, AuthResult, AuthState, AuthUser } from '@nj-botanical/shared';
+import type {
+  LoginInput,
+  SignupInput,
+  AuthResult,
+  AuthState,
+  AuthUser,
+} from '@nj-botanical/shared';
 import { handleError } from '@/utils/error';
 import { i18n } from '@/i18n';
 
@@ -88,6 +94,16 @@ export const useAuthStore = defineStore('auth', {
     },
 
     logoutUser(): void {
+      this.token = null;
+      this.user = null;
+
+      localStorage.removeItem('authToken');
+      localStorage.removeItem('userInfo');
+    },
+
+    async deleteUser(): Promise<void> {
+      await userApi.deleteUser();
+
       this.token = null;
       this.user = null;
 

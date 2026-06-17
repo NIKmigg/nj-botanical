@@ -1,5 +1,9 @@
 import type { Types, HydratedDocument } from "mongoose";
-import type { Address, LocalizedString, OrderStatus } from "@nj-botanical/shared";
+import type {
+  Address,
+  LocalizedString,
+  OrderStatus,
+} from "@nj-botanical/shared";
 
 /* ------------------------------------------------ */
 /* ORDER ITEM (DB / DOMAIN) */
@@ -26,7 +30,7 @@ export interface OrderItemDb {
 /* ------------------------------------------------ */
 
 export interface OrderDb {
-  userId: Types.ObjectId;
+  userId?: Types.ObjectId;
   email: string;
   shippingAddress: Address;
   billingAddress: Address;
@@ -34,6 +38,7 @@ export interface OrderDb {
   total: number;
   status: OrderStatus;
   comment?: string;
+  anonymizedAt?: Date;
 }
 
 /* ------------------------------------------------ */

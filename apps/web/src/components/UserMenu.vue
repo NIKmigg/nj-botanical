@@ -31,6 +31,10 @@
             {{ t('auth.logout') }}
           </button>
 
+          <button v-if="authStore.isLoggedIn" class="btn btn-ghost" @click="handleDeleteUser">
+            {{ t('auth.deleteUser') }}
+          </button>
+
           <button v-else class="btn btn-ghost" @click="openLogin">{{ t('auth.login') }}</button>
         </div>
       </div>
@@ -55,6 +59,12 @@
     authStore.logoutUser();
     cartStore.reset();
     router.push('/login');
+  };
+
+  const handleDeleteUser = async (): Promise<void> => {
+    await authStore.deleteUser();
+    cartStore.reset();
+    router.push('/');
   };
 
   const openLogin = (): void => {

@@ -37,12 +37,7 @@
   "info": {
     "title": "NJ Botanical",
     "text": "We carefully raise resilient vegetable seedlings, herbs and seasonal garden plants. If you have questions about location, care or pickup, we are happy to help.",
-    "badges": [
-      "Tomato plants",
-      "Zucchini plants",
-      "Cucumber plants",
-      "Herbs"
-    ]
+    "badges": ["Tomato plants", "Zucchini plants", "Cucumber plants", "Herbs"]
   },
   "apiErrors": {
     "UNAUTHORIZED": "Authorization required. Please log in.",
@@ -77,7 +72,8 @@
     "registerError": "Failed to register user.",
     "fetchUserSuccess": "User information fetched successfully.",
     "fetchUserError": "Failed to fetch user information.",
-    "loadAuthError": "Failed to load authentication data."
+    "loadAuthError": "Failed to load authentication data.",
+    "deleteUser": "Delete Account"
   },
   "cart": {
     "title": "Your cart",

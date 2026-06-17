@@ -50,4 +50,46 @@ export class OrderRepository {
       .lean<OrderLean>()
       .exec();
   }
+
+  /* ------------------------------------------------ */
+  /* ANONYMIZE DELETED USER IN ORDER */
+  /* ------------------------------------------------ */
+
+  async anonymizeByUserId(userId: string): Promise<void> {
+    await OrderModel.updateMany(
+      { userId },
+      {
+        $unset: {
+          userId: "",
+        },
+        $set: {
+          email: "deleted@user.local",
+
+          shippingAddress: {
+            firstName: "Deleted",
+            lastName: "User",
+            street: "",
+            houseNumber: "",
+            zip: "",
+            city: "",
+            country: "",
+            phone: "",
+          },
+
+          billingAddress: {
+            firstName: "Deleted",
+            lastName: "User",
+            street: "",
+            houseNumber: "",
+            zip: "",
+            city: "",
+            country: "",
+            phone: "",
+          },
+
+          anonymizedAt: new Date(),
+        },
+      },
+    );
+  }
 }

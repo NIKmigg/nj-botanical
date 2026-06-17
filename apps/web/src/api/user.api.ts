@@ -11,4 +11,7 @@ export const userApi = {
   signup(userData: SignupInput) {
     return http.post<AuthResult>('/auth/signup', userData).then((r) => r.data);
   },
+  deleteUser() {
+    return http.delete('/user/me').then((r) => r.data);
+  },
 };

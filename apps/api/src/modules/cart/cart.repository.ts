@@ -76,4 +76,8 @@ export class CartRepository {
       { upsert: true },
     ).exec();
   }
+
+  async deleteByUserId(userId: string): Promise<void> {
+    await CartModel.deleteOne({ userId });
+  }
 }

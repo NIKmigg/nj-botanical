@@ -37,12 +37,7 @@
   "info": {
     "title": "NJ Botanical",
     "text": "Wir ziehen robuste Gemüsejungpflanzen, Kräuter und saisonale Gartenpflanzen mit Sorgfalt vor. Für Fragen zu Standort, Pflege oder Abholung helfen wir dir gern weiter.",
-    "badges": [
-      "Tomatenpflanzen",
-      "Zucchinipflanzen",
-      "Gurkenpflanzen",
-      "Kräuter"
-    ]
+    "badges": ["Tomatenpflanzen", "Zucchinipflanzen", "Gurkenpflanzen", "Kräuter"]
   },
   "apiErrors": {
     "UNAUTHORIZED": "Autorisierung erforderlich. Bitte anmelden.",
@@ -77,7 +72,8 @@
     "registerError": "Fehler bei der Registrierung.",
     "fetchUserSuccess": "Benutzerdaten erfolgreich geladen.",
     "fetchUserError": "Fehler beim Laden der Benutzerdaten.",
-    "loadAuthError": "Fehler beim Laden der Authentifizierungsdaten."
+    "loadAuthError": "Fehler beim Laden der Authentifizierungsdaten.",
+    "deleteUser": "Account löschen"
   },
   "cart": {
     "title": "Dein Warenkorb",

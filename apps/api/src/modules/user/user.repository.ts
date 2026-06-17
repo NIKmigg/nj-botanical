@@ -31,4 +31,8 @@ export class UserRepository {
       { new: true },
     );
   }
+
+  async deleteById(userId: string) {
+    return UserModel.findByIdAndDelete(userId);
+  }
 }

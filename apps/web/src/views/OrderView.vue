@@ -10,14 +10,18 @@
         <fieldset
           class="fieldset w-full min-w-0 bg-base-100 rounded-box border border-base-300 p-6"
         >
-          <legend class="fieldset-legend text-lg font-semibold">{{ t('order.shippingAddress') }}</legend>
+          <legend class="fieldset-legend text-lg font-semibold">
+            {{ t('order.shippingAddress') }}
+          </legend>
           <AddressForm name-prefix="shippingAddress" />
         </fieldset>
 
         <fieldset
           class="fieldset w-full min-w-0 bg-base-100 rounded-box border border-base-300 p-6"
         >
-          <legend class="fieldset-legend text-lg font-semibold">{{ t('order.billingAddress') }}</legend>
+          <legend class="fieldset-legend text-lg font-semibold">
+            {{ t('order.billingAddress') }}
+          </legend>
 
           <label class="label cursor-pointer justify-start gap-3 pb-4 w-full min-w-0">
             <input
@@ -25,17 +29,13 @@
               type="checkbox"
               class="checkbox checkbox-primary"
             />
-            <span class="whitespace-normal wrap-break-words"
-              >{{ t('order.sameBilling') }}</span
-            >
+            <span class="whitespace-normal wrap-break-words">{{ t('order.sameBilling') }}</span>
           </label>
 
           <AddressForm v-if="!billingSameAsShipping" name-prefix="billingAddress" />
 
           <div v-else class="alert alert-soft alert-info mt-2">
-            <span class="whitespace-normal wrap-break-words"
-              >{{ t('order.billingCopied') }}</span
-            >
+            <span class="whitespace-normal wrap-break-words">{{ t('order.billingCopied') }}</span>
           </div>
 
           <label class="label cursor-pointer justify-start gap-3 pb-4 mt-6 w-full min-w-0">
@@ -44,15 +44,15 @@
               type="checkbox"
               class="checkbox checkbox-primary"
             />
-            <span class="whitespace-normal wrap-break-words"
-              >{{ t('order.saveAddresses') }}</span
-            >
+            <span class="whitespace-normal wrap-break-words">{{ t('order.saveAddresses') }}</span>
           </label>
         </fieldset>
         <fieldset
           class="fieldset w-full min-w-0 bg-base-100 rounded-box border border-base-300 p-6"
         >
-          <legend class="fieldset-legend text-lg font-semibold">{{ t('order.paymentMethod') }}</legend>
+          <legend class="fieldset-legend text-lg font-semibold">
+            {{ t('order.paymentMethod') }}
+          </legend>
 
           <label class="label">
             <Icon icon="mdi:cash" class="text-2xl mr-2" />
@@ -275,7 +275,7 @@
     const { valid } = await validate();
 
     if (!valid) {
-      alertStore.showMessage(t('global.validationErrors'), 'warning');
+      alertStore.showMessage(t('global.validationErrors'), undefined, 'warning');
       return;
     }
 

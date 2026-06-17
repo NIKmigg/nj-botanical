@@ -35,10 +35,7 @@ export function localizedArray(value: LocalizedStringArray | undefined, locale: 
   return value[key] || value.de || value.en || [];
 }
 
-export function localizedTextList(
-  value: LocalizedTextListWithLong | undefined,
-  locale: string,
-) {
+export function localizedTextList(value: LocalizedTextListWithLong | undefined, locale: string) {
   if (!value) return undefined;
   const key = localeKey(locale);
   return value[key] || value.de || value.en;
