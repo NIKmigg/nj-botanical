@@ -9,8 +9,18 @@ const routes = [
   },
   {
     path: '/login',
-    name: 'Login',
+    name: 'login',
     component: () => import('@/views/Login.vue'),
+  },
+  {
+    path: '/imprint',
+    name: 'imprint',
+    component: () => import('@/views/legal/ImprintView.vue'),
+  },
+  {
+    path: '/privacy',
+    name: 'privacy',
+    component: () => import('@/views/legal/PrivacyView.vue'),
   },
   {
     path: '/products',

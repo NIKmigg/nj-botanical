@@ -14,15 +14,13 @@
     </aside>
     <nav>
       <div class="grid grid-flow-col gap-4">
-        <a>
-          <Icon icon="mdi:twitter" class="text-3xl" />
-        </a>
-        <a>
-          <Icon icon="mdi:youtube" class="text-3xl" />
-        </a>
-        <a>
-          <Icon icon="mdi:instagram" class="text-3xl" />
-        </a>
+        <RouterLink to="/imprint" class="hover:bg-transparent hover:scale-110">
+          {{ t('legal.imprint') }}
+        </RouterLink>
+        -
+        <RouterLink to="/privacy" class="hover:bg-transparent hover:scale-110">
+          {{ t('legal.privacy') }}
+        </RouterLink>
       </div>
     </nav>
   </footer>
@@ -30,7 +28,6 @@
 
 <script setup lang="ts">
   import NJLogo from '@/assets/NJ.svg';
-  import { Icon } from '@iconify/vue';
   import { useI18n } from 'vue-i18n';
 
   const { t } = useI18n();

@@ -180,5 +180,9 @@
       "harvestMonth": "Ernte {month}",
       "pot": "{size} cm Topf"
     }
+  },
+  "legal": {
+    "imprint": "Impressum",
+    "privacy": "Datenschutzerklärung"
   }
 }

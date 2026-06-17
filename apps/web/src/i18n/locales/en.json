@@ -180,5 +180,9 @@
       "harvestMonth": "Harvest {month}",
       "pot": "{size} cm pot"
     }
+  },
+  "legal": {
+    "imprint": "Imprint",
+    "privacy": "Privacy Policy"
   }
 }
